@@ -1,0 +1,7 @@
+aiogram
+groq
+gtts
+duckduckgo-search
+youtube-search
+requests
+aiohttp
